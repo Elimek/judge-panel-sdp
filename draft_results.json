@@ -1,0 +1,50 @@
+[
+ {
+  "id": "D01",
+  "decision": "PANEL_SHARED_DIVERGENCE_HUMAN_REVIEW",
+  "unanimous": true,
+  "panel_sdp": 27.21975859711836,
+  "sdp_reason": "ok",
+  "ok": true
+ },
+ {
+  "id": "D02",
+  "decision": "PANEL_SPLIT_HUMAN_REVIEW",
+  "unanimous": false,
+  "panel_sdp": 1.1246732074350119,
+  "sdp_reason": "ok",
+  "ok": true
+ },
+ {
+  "id": "D03",
+  "decision": "PANEL_OK_FOR_HUMAN_REVIEW",
+  "unanimous": true,
+  "panel_sdp": 1.1246732074350119,
+  "sdp_reason": "ok",
+  "ok": true
+ },
+ {
+  "id": "D04",
+  "decision": "PANEL_UNCALIBRATED_HUMAN_REVIEW",
+  "unanimous": true,
+  "panel_sdp": null,
+  "sdp_reason": "undefined tetrachoric pair(s)",
+  "ok": true
+ },
+ {
+  "id": "D05",
+  "decision": "PANEL_SHARED_DIVERGENCE_HUMAN_REVIEW",
+  "unanimous": true,
+  "panel_sdp": 27.21975859711836,
+  "sdp_reason": "ok",
+  "ok": true
+ },
+ {
+  "id": "D06",
+  "decision": "PANEL_OK_FOR_HUMAN_REVIEW",
+  "unanimous": true,
+  "panel_sdp": -3.7628896680320434,
+  "sdp_reason": "ok",
+  "ok": true
+ }
+]

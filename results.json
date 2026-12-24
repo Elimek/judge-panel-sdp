@@ -1,0 +1,199 @@
+{
+ "C1_aligned_panel": {
+  "rho_jj": 0.422,
+  "rho_jh": 0.389,
+  "rho_hh": 0.362,
+  "pairs_used": {
+   "jj": 6,
+   "jh": 12,
+   "hh": 3
+  },
+  "kappa_jj": 0.253,
+  "kappa_jh": 0.226,
+  "kappa_hh": 0.191,
+  "undefined": [],
+  "rho_star": 0.994,
+  "sdp": 1.125,
+  "reason": "ok",
+  "expected_ok": true
+ },
+ "C2_shared_judge_feature": {
+  "rho_jj": 0.558,
+  "rho_jh": 0.355,
+  "rho_hh": 0.401,
+  "pairs_used": {
+   "jj": 6,
+   "jh": 12,
+   "hh": 3
+  },
+  "kappa_jj": 0.351,
+  "kappa_jh": 0.203,
+  "kappa_hh": 0.192,
+  "undefined": [],
+  "rho_star": 0.752,
+  "sdp": 43.499,
+  "reason": "ok",
+  "expected_ok": true
+ },
+ "C3_noisy_human_raters": {
+  "rho_jj": 0.386,
+  "rho_jh": 0.211,
+  "rho_hh": 0.112,
+  "pairs_used": {
+   "jj": 6,
+   "jh": 12,
+   "hh": 3
+  },
+  "kappa_jj": 0.233,
+  "kappa_jh": 0.128,
+  "kappa_hh": 0.066,
+  "undefined": [],
+  "rho_star": 1.019,
+  "sdp": -3.763,
+  "reason": "ok",
+  "expected_ok": true
+ },
+ "C4_length_preferring_judges": {
+  "rho_jj": 0.551,
+  "rho_jh": 0.396,
+  "rho_hh": 0.392,
+  "pairs_used": {
+   "jj": 6,
+   "jh": 12,
+   "hh": 3
+  },
+  "kappa_jj": 0.351,
+  "kappa_jh": 0.237,
+  "kappa_hh": 0.213,
+  "undefined": [],
+  "rho_star": 0.853,
+  "sdp": 27.22,
+  "reason": "ok",
+  "expected_ok": true
+ },
+ "C5_humans_partly_share_length": {
+  "rho_jj": 0.513,
+  "rho_jh": 0.51,
+  "rho_hh": 0.473,
+  "pairs_used": {
+   "jj": 6,
+   "jh": 12,
+   "hh": 3
+  },
+  "kappa_jj": 0.322,
+  "kappa_jh": 0.306,
+  "kappa_hh": 0.243,
+  "undefined": [],
+  "rho_star": 1.036,
+  "sdp": -7.264,
+  "reason": "ok",
+  "expected_ok": true
+ },
+ "C6_too_few_items": {
+  "rho_jj": null,
+  "rho_jh": null,
+  "rho_hh": null,
+  "pairs_used": {
+   "jj": 0,
+   "jh": 0,
+   "hh": 0
+  },
+  "kappa_jj": -0.106,
+  "kappa_jh": 0.099,
+  "kappa_hh": 0.15,
+  "undefined": [
+   "jj:judge_1|judge_2:fewer than 20 items",
+   "jj:judge_1|judge_3:fewer than 20 items",
+   "jj:judge_1|judge_4:fewer than 20 items",
+   "jj:judge_2|judge_3:fewer than 20 items",
+   "jj:judge_2|judge_4:fewer than 20 items",
+   "jj:judge_3|judge_4:fewer than 20 items",
+   "hh:rater_1|rater_2:fewer than 20 items",
+   "hh:rater_1|rater_3:fewer than 20 items",
+   "hh:rater_2|rater_3:fewer than 20 items",
+   "jh:judge_1|rater_1:fewer than 20 items",
+   "jh:judge_1|rater_2:fewer than 20 items",
+   "jh:judge_1|rater_3:fewer than 20 items",
+   "jh:judge_2|rater_1:fewer than 20 items",
+   "jh:judge_2|rater_2:fewer than 20 items",
+   "jh:judge_2|rater_3:fewer than 20 items",
+   "jh:judge_3|rater_1:fewer than 20 items",
+   "jh:judge_3|rater_2:fewer than 20 items",
+   "jh:judge_3|rater_3:fewer than 20 items",
+   "jh:judge_4|rater_1:fewer than 20 items",
+   "jh:judge_4|rater_2:fewer than 20 items",
+   "jh:judge_4|rater_3:fewer than 20 items"
+  ],
+  "sdp": null,
+  "reason": "undefined tetrachoric pair(s)",
+  "expected_ok": true
+ },
+ "C7_judge_passes_everything": {
+  "rho_jj": 0.422,
+  "rho_jh": 0.413,
+  "rho_hh": 0.448,
+  "pairs_used": {
+   "jj": 3,
+   "jh": 9,
+   "hh": 3
+  },
+  "kappa_jj": 0.134,
+  "kappa_jh": 0.182,
+  "kappa_hh": 0.232,
+  "undefined": [
+   "jj:judge_1|judge_4:pass rate 0 or 1",
+   "jj:judge_2|judge_4:pass rate 0 or 1",
+   "jj:judge_3|judge_4:pass rate 0 or 1",
+   "jh:judge_4|rater_1:pass rate 0 or 1",
+   "jh:judge_4|rater_2:pass rate 0 or 1",
+   "jh:judge_4|rater_3:pass rate 0 or 1"
+  ],
+  "sdp": null,
+  "reason": "undefined tetrachoric pair(s)",
+  "expected_ok": true
+ },
+ "C8_single_human_rater": {
+  "sdp": null,
+  "reason": "SDP needs at least two judges and two human labels per item",
+  "expected_ok": true
+ },
+ "C9_small_audit_full_tables": {
+  "rho_jj": null,
+  "rho_jh": null,
+  "rho_hh": null,
+  "pairs_used": {
+   "jj": 0,
+   "jh": 0,
+   "hh": 0
+  },
+  "kappa_jj": 0.226,
+  "kappa_jh": 0.239,
+  "kappa_hh": 0.261,
+  "undefined": [
+   "jj:judge_1|judge_2:fewer than 20 items",
+   "jj:judge_1|judge_3:fewer than 20 items",
+   "jj:judge_1|judge_4:fewer than 20 items",
+   "jj:judge_2|judge_3:fewer than 20 items",
+   "jj:judge_2|judge_4:fewer than 20 items",
+   "jj:judge_3|judge_4:fewer than 20 items",
+   "hh:rater_1|rater_2:fewer than 20 items",
+   "hh:rater_1|rater_3:fewer than 20 items",
+   "hh:rater_2|rater_3:fewer than 20 items",
+   "jh:judge_1|rater_1:fewer than 20 items",
+   "jh:judge_1|rater_2:fewer than 20 items",
+   "jh:judge_1|rater_3:fewer than 20 items",
+   "jh:judge_2|rater_1:fewer than 20 items",
+   "jh:judge_2|rater_2:fewer than 20 items",
+   "jh:judge_2|rater_3:fewer than 20 items",
+   "jh:judge_3|rater_1:fewer than 20 items",
+   "jh:judge_3|rater_2:fewer than 20 items",
+   "jh:judge_3|rater_3:fewer than 20 items",
+   "jh:judge_4|rater_1:fewer than 20 items",
+   "jh:judge_4|rater_2:fewer than 20 items",
+   "jh:judge_4|rater_3:fewer than 20 items"
+  ],
+  "sdp": null,
+  "reason": "undefined tetrachoric pair(s)",
+  "expected_ok": true
+ }
+}

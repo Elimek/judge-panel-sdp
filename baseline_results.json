@@ -1,0 +1,53 @@
+{
+ "rows": [
+  [
+   "C1_aligned_panel",
+   0.253,
+   0.226,
+   0.027,
+   "TRUST_PANEL",
+   1.125,
+   "SDP_LOW"
+  ],
+  [
+   "C2_shared_judge_feature",
+   0.351,
+   0.203,
+   0.148,
+   "TRUST_PANEL",
+   43.499,
+   "SDP_HIGH"
+  ],
+  [
+   "C3_noisy_human_raters",
+   0.233,
+   0.128,
+   0.105,
+   "TRUST_PANEL",
+   -3.763,
+   "SDP_LOW"
+  ],
+  [
+   "C4_length_preferring_judges",
+   0.351,
+   0.237,
+   0.115,
+   "TRUST_PANEL",
+   27.22,
+   "SDP_HIGH"
+  ],
+  [
+   "C5_humans_partly_share_length",
+   0.322,
+   0.306,
+   0.016,
+   "TRUST_PANEL",
+   -7.264,
+   "SDP_LOW"
+  ]
+ ],
+ "baseline_trusts_but_sdp_high": [
+  "C2_shared_judge_feature",
+  "C4_length_preferring_judges"
+ ]
+}

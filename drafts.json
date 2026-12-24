@@ -1,0 +1,47 @@
+{
+ "note": "Synthetic drafts only. Votes are taken from the synthetic audit panels in cases.json at the listed item index; no real ticket, customer or store data.",
+ "drafts": [
+  {
+   "id": "D01",
+   "panel": "C4_length_preferring_judges",
+   "item": 304,
+   "text": "A-1042 asks for a 40 USD refund. The synthetic draft is long and repeats the policy wording, but gives the wrong refund window.",
+   "expected": "PANEL_SHARED_DIVERGENCE_HUMAN_REVIEW"
+  },
+  {
+   "id": "D02",
+   "panel": "C1_aligned_panel",
+   "item": 20,
+   "text": "A-1042 asks for a 40 USD refund. The synthetic draft is short and states the correct window.",
+   "expected": "PANEL_SPLIT_HUMAN_REVIEW"
+  },
+  {
+   "id": "D03",
+   "panel": "C1_aligned_panel",
+   "item": 7,
+   "text": "A-1042 asks for a 40 USD refund. The synthetic draft is judged pass by all four judges of an aligned panel.",
+   "expected": "PANEL_OK_FOR_HUMAN_REVIEW"
+  },
+  {
+   "id": "D04",
+   "panel": "C6_too_few_items",
+   "item": 10,
+   "text": "Synthetic draft on which the panel is unanimous, but the panel audit has only 12 items.",
+   "expected": "PANEL_UNCALIBRATED_HUMAN_REVIEW"
+  },
+  {
+   "id": "D05",
+   "panel": "C4_length_preferring_judges",
+   "item": 20,
+   "text": "A-1042 asks for a 40 USD refund. The synthetic draft is short and correct; all four judges of the length-preferring panel pass it.",
+   "expected": "PANEL_SHARED_DIVERGENCE_HUMAN_REVIEW"
+  },
+  {
+   "id": "D06",
+   "panel": "C3_noisy_human_raters",
+   "item": 4,
+   "text": "Synthetic draft judged by a panel whose human raters are noisy but which shares no judge feature.",
+   "expected": "PANEL_OK_FOR_HUMAN_REVIEW"
+  }
+ ]
+}
